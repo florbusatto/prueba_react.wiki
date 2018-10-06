@@ -3,6 +3,7 @@
 **El siguiente ejercicio fue desarrollado para Bibam Group. El proyecto está disponible en: **
 
 La prueba consiste en maquetar la imagen de portada del link de referencia: https://html5up.net/telephasic
+
 A continuación se detallan los recursos empleados, estructura de archivos e indicaciones para instalar y correr el proyecto en un entorno local.
 
 
