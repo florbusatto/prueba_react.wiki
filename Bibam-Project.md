@@ -13,10 +13,62 @@ A continuación se detallan los recursos empleados, estructura de archivos e ind
 * React
 * Styled Components
 
-**Recursos extras:**
+**Fuente Tipográfica:**
 
 Tipografía empleada: Source Sans Pro: https://fonts.google.com/specimen/Source+Sans+Pro
 
-**Estructura de archivos.**
+**Device**
 
+Maquetado disponible para versión desktop.
 
+**Estructura de archivos y su uso**
+
+El proyecto fue realizado empleando create-react-app. A continuación detallaré cada una de las carpetas del proyecto y su función.
+
+1. prueba_react: carpeta principal del proyecto que contiene la aplicación "my-app"
+
+2. my-app: carpeta que contiene la aplicación con cada uno de los ficheros que permiten correr el proyecto. Dentro de la misma podemos encontrar: 
+
+3. node_modules: directorio que se crea cuando ejecutamos el comando npm install, contiene todas las dependencias del proyecto.
+4. src: carpeta en la cual se encuentra todo el código de la app. A saber:
+
+* src/components: en esta carpeta se encuentran los componentes React. Este proyecto cuenta con 6 componentes:
+
+  1. Wrapper: Componente que funciona a modo de "div" contenedor.
+
+  1. Link: Componente que engloba los links "Dropdown", "Left Sidebar", "Right Sidebar" y "No Sidebar". El nombre es solo 
+  a modo de referencia, en el maquetado no hay links funcionales.
+
+  1. Title: Componente que hace referencia al titulo central de la home maquetada:"Telephasic is a responsive site 
+  template by HTML5 UP".
+
+  1. Subtitle: Componente en el que se estila el subtitulo de la pieza maquetada: "Designed and built by AJ and released 
+  for free under the Creative Commons Attribution 3.0 license".
+
+  1. Button: Componente que incluye el estilado del botón "TELEPHASIC" que aparece en el centro de los "links".
+
+  1. SecondButton: En este caso este "component", incluye al botón blanco en el que se cita la leyenda: "Get this party 
+  started ".
+
+* src/app.css y scr/index.css: archivos de css con estilos generales y predeterminados para nuestro proyecto. App.css es el css que se aplica al componente App de React e index.css es el css general de la aplicación. En el proyecto ninguno de estos dos archivos fueron modificados, los estilos se trabajaron en cada componente de la carpeta "components".
+
+* src/app.js: archivo de inicio principal de nuestro proyecto. En el se renderizan los distintos componentes para mostrarlos visualmente.
+
+* src/index.js y src/App.test.js: En index.js se encuentran importados todos los recursos de la esctructura básica de la App, a saber: React, ReactDOM, index.css, App y ServiceWorker.
+
+1. package.json: para gestionar nuestras dependencias, también usado para las reglas babel.
+1. webpack.config.js, webpack.config.prod.js: archivos de configuración webpack para modo desarrollo y producción, respectivamente.
+
+Setup
+Como dependencia del proyecto se encuentra Nodejs > v6.0..
+
+El resto de las dependencias se encuentran listadas en el archivo app/package.json y son instalables via npm.
+
+$ npm install
+$ npm start
+Para correr los tests
+
+$ npm test
+Y para generar la documentación
+
+$ npm run doc
