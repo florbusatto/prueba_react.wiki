@@ -6,7 +6,6 @@ El siguiente ejercicio fue desarrollado para Bibam Group. La prueba consiste en 
 
 **Stack Tecnológico utilizado:**
 
-* Webpack
 * React
 * Styled Components
 
