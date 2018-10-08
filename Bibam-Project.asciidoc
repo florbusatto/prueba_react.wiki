@@ -19,9 +19,10 @@ Maquetado disponible para versión desktop. Zoom de pantalla: 75%.
 
 **Estructura de archivos y su uso**
 
-**prueba_react:** carpeta principal del proyecto que contiene la aplicación "my-app".
+**prueba_react:** carpeta principal del proyecto que contiene la aplicación "my-app" y un readme con breve detalle del proyecto y link para leer la explicación completa en Wiki Github.
 
  ├── my-app
+ ├── README.md
 
 **Estructura de "my-app"**
 
