@@ -19,15 +19,9 @@ Maquetado disponible para versión desktop. Zoom de pantalla: 75%.
 
 **Estructura de archivos y su uso**
 
-**prueba_react:** carpeta principal del proyecto que contiene la aplicación "my-app", el archivo png con el modelo a maquetar y un README.
+**prueba_react:** carpeta principal del proyecto que contiene la aplicación "my-app".
 
  ├── my-app
-
- └── mockup-prueba-react.png
-      
- └── README
-
-
 
 **Estructura de "my-app"**
 
