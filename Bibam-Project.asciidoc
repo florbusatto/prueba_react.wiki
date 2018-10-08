@@ -29,7 +29,6 @@ Maquetado disponible para versión desktop. Zoom de pantalla: 75%.
  my-app
 
        ├── README.md
-       ├── node_modules
        ├── package.json
        ├── package-lock.json 
        ├── .gitignore
@@ -50,8 +49,6 @@ Maquetado disponible para versión desktop. Zoom de pantalla: 75%.
 El proyecto fue realizado empleando create-react-app. A continuación detallaré cada una de las carpetas que componen "my-app" y su función.
 
 **my-app: **carpeta que contiene la aplicación conformada por subcarpetas y archivos que se citan a continuación:
-
-* node_modules: directorio que se crea al ejecutar el comando npm install, contiene todas las dependencias del proyecto.
 
 * public: carpeta que incluye el archivo json "manifest", icono favicon oficial de React y el archivo index.html.
 
